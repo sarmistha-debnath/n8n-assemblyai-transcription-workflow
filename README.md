@@ -4,7 +4,7 @@ This n8n workflow sends an audio file to AssemblyAI, waits for the transcript an
 
 ![Workflow in the n8n editor](workflow-canvas.png)
 
-I built this because the AssemblyAI node starts the transcription but does not wait for it to finish. The first response comes back with `"text": null` and you have to work out the waiting part yourself.
+I built this to learn how the AssemblyAI node works in n8n. The node starts the transcription but does not wait for it to finish, so the workflow waits and checks the status until the text is ready. AssemblyAI has a similar example in their n8n docs.
 
 ## Steps in the workflow
 
